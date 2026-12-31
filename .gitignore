@@ -1,0 +1,17 @@
+.DS_Store
+*.exe
+*.zip
+*.pdb
+*.bak
+*.new
+*.log
+preferences.xml
+legacy/
+previews/
+Sun.ico
+Sun.svg
+Graphite.png
+Icon.md
+bin/
+obj/
+.vs/
